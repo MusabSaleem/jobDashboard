@@ -1,9 +1,11 @@
-import JobDashboard from "./components/jobDashboard";
+
+import MainContainer from "./pages";
 
 const App = () => {
   return (
     <>
-      <JobDashboard />
+      <MainContainer />
+
     </>
   );
 };
